@@ -8,7 +8,6 @@ const components = require('../components/export');
 const channels = require('../data/channels.json');
 
 async function resolve(interaction) {
-    await interaction.deferReply();
     const channel = interaction.channel;
     let body;
     let locked = false;
