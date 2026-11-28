@@ -51,6 +51,9 @@ View a preview of the specified studio
 Show a short preview of a rule (reserved for staff)
 /rule <rule>
 
+Resolve help threads (you need to own it first)
+/resolve
+
 *Commands shown may not reflect current list of commands
 ```
 

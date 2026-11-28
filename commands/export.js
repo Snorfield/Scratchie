@@ -6,6 +6,7 @@ const explore = require('./explore');
 const news = require('./news');
 const password = require('./password');
 const rule = require('./rule');
+const rule = require('./resolve');
 
 module.exports = {
     ping,
@@ -15,5 +16,6 @@ module.exports = {
     explore,
     news,
     password,
-    rule
+    rule,
+    resolve
 }
