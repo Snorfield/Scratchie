@@ -11,13 +11,14 @@ async function resolve(interaction) {
     const channel = interaction.channel;
     let body;
     let locked = false;
+    const RESOLVED_TAG = "1142779311611465819";
 
     if (!channel?.isThread() && channel.parentId !== channels['help-channel']) {
         body = "Not a help channel!";
     } else if (channel.ownerId !== interaction.user.id) {
         body = "You do not have permission to resolve this post.";
     } else {
-        body = "Post resolved.";
+        body = "Post resolved. If you think this is a mistake, please tell a moderator to reopen this post.";
         locked = true;
     }
 
@@ -37,10 +38,11 @@ async function resolve(interaction) {
             flags: MessageFlags.IsComponentsV2
         });
 
-        if (locked) {
+        if (locked && !channel.appliedTags.includes(RESOLVED_TAG)) {
             await channel.setLocked(true);
+            await channel.setAppliedTags([...channel.appliedTags, RESOLVED_TAG].slice(0, 5));
         }
-
+    }
     } else {
         return interaction.editReply(components.container(
             "Error with resolve!",
