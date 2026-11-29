@@ -41,8 +41,8 @@ async function resolve(interaction) {
         if (locked && !channel.appliedTags.includes(RESOLVED_TAG)) {
             await channel.setLocked(true);
             await channel.setAppliedTags([...channel.appliedTags, RESOLVED_TAG].slice(0, 5));
-        }
     }
+        
     } else {
         return interaction.editReply(components.container(
             "Error with resolve!",
