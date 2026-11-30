@@ -57,7 +57,7 @@ Show a short preview of a rule (reserved for staff)
 ## Developers & Contributors
 ### Developers
 Thanks to all our great developers!
-- **Snorfield (sborf)**: Maintainer, reviewer and engineering lead
+- **Snorfield (S. Norfield)**: Maintainer, reviewer and engineering lead
 - **rosics-code (John)**: Developer
 - **josh-cubed (Josh)**: Reviewer and developer
 ### Contributors
