@@ -5,7 +5,7 @@ const emojis = require('../data/emojis.json');
 async function explore(interaction) {
     await interaction.deferReply();
 
-    const information = await get('https://raw.githubusercontent.com/scratchexplore/backend/refs/heads/main/data/trending.json');
+    const information = await get('https://explorescratch.github.io/server/explore.json');
 
     if (information && Array.isArray(information)) {
 
