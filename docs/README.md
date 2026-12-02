@@ -1,3 +1,11 @@
+<pre>
+<div align='center'>
+    /\_/\    
+( ^-^ )
+/     \
+</div>
+</pre>
+
 <div align='center'>
   <img alt="GitHub Contributors" src="https://img.shields.io/github/contributors/Snorfield/Scratchie?style=flat&color=%23FFAE00">
   <img alt="GitHub Forks" src="https://img.shields.io/github/forks/Snorfield/Scratchie?style=flat&color=%23FFAE00">
