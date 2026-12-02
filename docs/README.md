@@ -2,7 +2,7 @@
   <img alt="GitHub Contributors" src="https://img.shields.io/github/contributors/Snorfield/Scratchie?style=flat&color=%23FFAE00">
   <img alt="GitHub Forks" src="https://img.shields.io/github/forks/Snorfield/Scratchie?style=flat&color=%23FFAE00">
 </div>
-<h1 align='center'>Scratchie</h1>
+<h1 align='center'>😺 Scratchie</h1>
 
 General purpose bot for the Scratch Community discord server.
 
