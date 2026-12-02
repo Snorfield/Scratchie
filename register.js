@@ -66,6 +66,16 @@ const commands = [
         .toJSON(),
 
     new SlashCommandBuilder()
+        .setName('resolve')
+        .setDescription('Resolve a help thread')
+        .setContexts([
+            InteractionContextType.Guild,
+            InteractionContextType.BotDM,
+            InteractionContextType.PrivateChannel
+        ])
+        .toJSON(),
+
+    new SlashCommandBuilder()
         .setName('news')
         .setDescription('View new Scratch news articles')
         .setContexts([
