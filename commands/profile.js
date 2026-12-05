@@ -1,13 +1,14 @@
 const get = require('../functions/fetch');
 const components = require('../components/export');
 const emojis = require('../data/emojis.json');
+const links = require('../data/links.json');
 
 async function profile(interaction) {
     await interaction.deferReply();
 
     const username = interaction.options.getString('username');
 
-    const information = await get(`https://api.scratch.mit.edu/users/${username}`);
+    const information = await get(links.profile);
 
     if (information) {
         return interaction.editReply(components.profile(information));

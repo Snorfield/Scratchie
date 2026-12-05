@@ -1,0 +1,8 @@
+{
+    "project": "https://api.scratch.mit.edu/projects/${id}",
+    "studio":  "https://api.scratch.mit.edu/studios/${id}",
+    "profile": "https://api.scratch.mit.edu/users/${username}",
+    "news": "https://api.scratch.mit.edu/news?limit=3",
+    "allNews": "https://scratch.mit.edu/discuss/5",
+    "explore": "https://explorescratch.github.io/server/explore.json"
+}

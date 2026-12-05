@@ -1,11 +1,12 @@
 const get = require('../functions/fetch');
 const components = require('../components/export');
 const emojis = require('../data/emojis.json');
+const links = require('../data/links.json');
 
 async function news(interaction) {
     await interaction.deferReply();
 
-    const information = await get('https://api.scratch.mit.edu/news?limit=3');
+    const information = await get(links.news);
 
     if (information) {
 
@@ -60,7 +61,7 @@ async function news(interaction) {
                 {
                     type: 2,
                     style: 5,
-                    url: "https://scratch.mit.edu/discuss/5",
+                    url: links.allNews,
                     label: "See All News",
                     disabled: false
                 }

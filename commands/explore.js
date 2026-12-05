@@ -1,11 +1,12 @@
 const get = require('../functions/fetch');
 const components = require('../components/export');
 const emojis = require('../data/emojis.json');
+const links = require('../data/links.json');
 
 async function explore(interaction) {
     await interaction.deferReply();
 
-    const information = await get('https://explorescratch.github.io/server/explore.json');
+    const information = await get(links.explore);
 
     if (information && Array.isArray(information)) {
 
