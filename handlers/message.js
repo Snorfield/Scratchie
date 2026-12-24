@@ -8,9 +8,7 @@ const crypto = require('crypto');
 const semanticize = require('../functions/semanticize');
 const randomArrayInt = require('../functions/random');
 const type = require('../functions/type.js');
-const {
-    PermissionFlagsBits
-} = require('discord.js');
+const { PermissionFlagsBits } = require('discord.js');
 const emojis = require('../data/emojis.json');
 const roles = require('../data/roles.json');
 
@@ -114,7 +112,7 @@ function captureLinks(message) {
             }, 3000);
         }
         if (projectLink.test(message.content)) {
-            message.reply(components.container(
+            await message.reply(components.container(
                 `Hey <@${message.author.id}>, please keep project advertisements to https://discord.com/channels/1140996822131802192/1140996823364943939 and https://discord.com/channels/1140996822131802192/1145818943462850581. \n-# If you weren't advertising, you can ignore this message.`,
                 16756224
             ));
@@ -125,7 +123,7 @@ function captureLinks(message) {
         }
         
         if (studioLink.test(message.content)) {
-            message.reply(components.container(
+           await message.reply(components.container(
                 `Hey <@${message.author.id}>, please keep studio advertisements to https://discord.com/channels/1140996822131802192/1140996823364943939 and https://discord.com/channels/1140996822131802192/1141402927999762462. \n-# If you weren't advertising, you can ignore this message.`,
                 16756224
             ));
@@ -180,7 +178,7 @@ async function captureHelp(message) {
     ];
 
     if (helpPhrases.some(phrase => content.includes(phrase))) {
-        return message.reply(components.container(
+        await message.reply(components.container(
             `👋 Hey <@${message.author.id}>, please check out https://discord.com/channels/1140996822131802192/1141083052076957887 if you need help!`,
             16756224
         ));
@@ -188,12 +186,14 @@ async function captureHelp(message) {
         setTimeout(() => {
             message.delete().catch(() => {});
         }, 3000);
+
+      return;
     }
 
     // we don't need specific phrases for this because it's already returning if you're not a new member.
     // So we can assume a new member mentioning collab probably means this.
     if (content.includes('collab')) {
-        return message.reply(components.container(
+        await message.reply(components.container(
             `👋 Hey <@${message.author.id}>, please check out https://discord.com/channels/1140996822131802192/1141402927999762462 if you would like to collaborate!`,
             16756224
         ));
@@ -201,6 +201,8 @@ async function captureHelp(message) {
         setTimeout(() => {
             message.delete().catch(() => {});
         }, 3000);
+        
+      return;
     }
 }
 
